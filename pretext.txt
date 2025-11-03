@@ -1,0 +1,38 @@
+import sys
+input = sys.stdin.readline
+
+##single + range in that single to operate merge w array too.
+# t = int(input())
+# for _ in range(t):
+
+##single inputting
+# t = int(input())
+
+##array inputting
+# n = int(input())                 
+# arr = list(map(int, input().split()))  
+
+##stripping string inputs
+# t = int(input())
+# for _ in range(t):
+#     s = input().strip()
+
+
+# # General announcement
+# # *****
+# # Taking input in python
+
+##Input for single integer:
+test=int(input())
+
+##Input for multiple integers:
+a,b=map(int,input().split())
+
+##Input for an array of integers:
+arr=list(map(int,input().split()))
+
+##If you have multiple test cases in question, take input for number of test cases
+
+test=int(input())
+for i in range(test):
+     # Write code here
